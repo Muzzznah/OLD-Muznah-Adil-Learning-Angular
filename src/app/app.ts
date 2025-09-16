@@ -1,28 +1,34 @@
-import { Component, signal } from '@angular/core';
+import { Component } from '@angular/core';
 import { RouterOutlet } from '@angular/router';
-import {User} from './Shared/Models/user';
-import {of} from 'rxjs';
+import {User} from "./Shared/Models/user";
+import {JsonPipe, NgForOf} from "@angular/common";
 
 @Component({
   selector: 'app-root',
-  imports: [RouterOutlet],
-  styleUrl: './app.css',
-  templateUrl: './app.html'
+  standalone: true,
+  imports: [RouterOutlet, NgForOf, JsonPipe],
+  templateUrl: './app.html',
+  styleUrl: './app.css'
 })
-export class App {
-  protected readonly title = signal('Muznah-Adil-Learning-Angular');
-  // let's make a variable
-  name : string = "Muznah Adil"
-  intro : string = "Motivated and compassionate customer service professional with over \none year of hands-on experience in retail and food service environments."
-  // Once you assign a var type, it is forever that type
+export class AppComponent {
+  title= 'User Generation';
 
-  userOne: User = {id:1, firstName:"Muznah", LastName:"Adil", department:"Programing", isAdmin:true};
+  user1 : User = {id: 1, firstName: "Matt", lastName: "Haug", department: "Programming", isAdmin: false};
+  user2 : User = {id: 2, firstName: "Darren", lastName: "Takakki", department: "Web Dev", isAdmin: true};
+  //Can declare values either way
+  userList: User[] = //any[] would have worked as well
+    [this.user1,this.user2,
+      {id: 3, firstName: "John", lastName: "Doe", department: "Programming", isAdmin: false},
+      {id: 4, firstName: "Jane", lastName: "Doe", department: "Programming", isAdmin:true}
+    ]
+//Function that gets called from our onclick. Takes in an
+  //arguement ofa variable called user, which is type User and returns void
+  toggleAdminStatus(user: User): void {
+    user.isAdmin = !user.isAdmin;
+  }
 
-  userList : User[] = [
-    this.userOne,
-    {id:1, firstName:"Mahta", LastName:"Adil", department:"Programing", isAdmin:false},
-    {id:1, firstName:"joclye", LastName:"Adil", department:"Programing", isAdmin:false}
-  ]
 
-  protected readonly of = of;
+
+
+
 }
