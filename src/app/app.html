@@ -4,7 +4,7 @@
     <h3>{{ cat.firstName }} {{ cat.lastName }}</h3>
     <p>ID: {{ cat.id }}</p>
     <p>BREED: {{ cat.breed }}</p>
-    <p>Fluffy: {{ cat.isFurry ? 'Yes' : 'No' }}</p> <!-- ternary operator to give user appropriate feedback -->
+    <p>FLUFFY: {{ cat.isFurry ? 'Yes' : 'No' }}</p> <!-- ternary operator to give user appropriate feedback -->
     <!-- button to toggle admin status -->
     <button (click)="toggleFluffyStatus(cat)" class="toggle-button">
       Toggle Fluffy Status
