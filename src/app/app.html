@@ -1,13 +1,13 @@
 <div class="container">
-  <h2>User List</h2>
-  <div *ngFor="let user of userList" class="user-card">
-    <h3>{{ user.firstName }} {{ user.lastName }}</h3>
-    <p>ID: {{ user.id }}</p>
-    <p>Department: {{ user.department }}</p>
-    <p>Admin: {{ user.isAdmin ? 'Yes' : 'No' }}</p> <!-- ternary operator to give user appropriate feedback -->
+  <h2>Cat List</h2>
+  <div *ngFor="let cat of catList" class="user-card">
+    <h3>{{ cat.firstName }} {{ cat.lastName }}</h3>
+    <p>ID: {{ cat.id }}</p>
+    <p>BREED: {{ cat.breed }}</p>
+    <p>FLUFFY: {{ cat.isFurry ? 'Yes' : 'No' }}</p> <!-- ternary operator to give user appropriate feedback -->
     <!-- button to toggle admin status -->
-    <button (click)="toggleAdminStatus(user)" class="toggle-button">
-      Toggle Admin Status
+    <button (click)="toggleFluffyStatus(cat)" class="toggle-button">
+      Toggle Fluffy Status
     </button>
   </div>
 </div>
