@@ -13,11 +13,4 @@ import {CatListComponent} from './cat-list/cat-list.component';
 })
 export class AppComponent {
   title= 'CAT Adoption';
-
-
-
-
-
-
-
 }
