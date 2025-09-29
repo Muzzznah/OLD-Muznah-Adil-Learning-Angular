@@ -1,9 +1,12 @@
 import { Component } from '@angular/core';
 import {Cat} from '../Shared/Models/cat';
+import {NgForOf} from '@angular/common';
 
 @Component({
   selector: 'app-cat-list',
-  imports: [],
+  imports: [
+    NgForOf
+  ],
   templateUrl: './cat-list.component.html',
   styleUrl: './cat-list.component.css'
 })

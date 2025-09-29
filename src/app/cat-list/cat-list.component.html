@@ -1,1 +1,11 @@
-<p>cat-list works!</p>
+<table>
+  <tbody>
+  <tr *ngFor = "let cat of catList">
+    <td>{{cat.id}}</td>
+    <td>{{cat.firstName}}</td>
+    <td>{{cat.lastName}}</td>
+    <td>{{cat.breed}}</td>
+    <td>{{cat.isFurry ? 'Yes' : 'No'}}</td>
+  </tr>
+  </tbody>
+</table>
