@@ -1,10 +1,12 @@
 
 
 .container {
-  max-width: 600px;
-  margin: 0 auto;
+  background-color: rgb(235, 174, 203);
+  margin: 10px;
   padding: 20px;
   border-radius: 8px;
+  box-shadow: 0 4px 10px rgba(255, 255, 255, 0.64);
+
 }
 
 h2 {
@@ -14,13 +16,17 @@ h2 {
 }
 
 tr {
-  background-color: #d77474;
+  font-size: 20px;
   padding: 15px;
   margin-bottom: 15px;
   border-radius: 5px;
-  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  border-color: white;
+  /*box-shadow: 0 2px 4px rgba(0, 0, 0, 0.68);*/
 }
 
+td{
+  padding: 15px;
+}
 .user-card h3 {
   margin: 0;
   color: #880027;

@@ -1,18 +1,18 @@
 import { ComponentFixture, TestBed } from '@angular/core/testing';
 
 import { CatDetailComponent } from './cat-detail.component';
-import {CatListItemsComponent} from '../cat-list-items/cat-list-items.component';
-describe('CatListItemsComponent', () => {
-  let component: CatListItemsComponent;
-  let fixture: ComponentFixture<CatListItemsComponent>;
+import {CatDetailsComponent} from '../cat-list/cat-list.component';
+describe('CatDetailsComponent', () => {
+  let component: CatDetailsComponent;
+  let fixture: ComponentFixture<CatDetailsComponent>;
 
   beforeEach(async () => {
     await TestBed.configureTestingModule({
-      imports: [CatListItemsComponent]
+      imports: [CatDetailsComponent]
     })
       .compileComponents();
 
-    fixture = TestBed.createComponent(CatListItemsComponent);
+    fixture = TestBed.createComponent(CatDetailsComponent);
     component = fixture.componentInstance;
     fixture.detectChanges();
   });

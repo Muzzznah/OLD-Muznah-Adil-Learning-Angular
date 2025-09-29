@@ -1,7 +1,7 @@
 import {Component, OnInit} from '@angular/core';
 import {Cat} from '../Shared/Models/cat';
 import {NgForOf} from '@angular/common';
-import {CatDetailComponent, CatListItemsComponent} from '../cat-detail/cat-detail.component';
+import {CatDetailComponent, CatListItemsComponent} from "../cat-detail/cat-detail.component";
 
 @Component({
     imports: [
@@ -12,7 +12,7 @@ import {CatDetailComponent, CatListItemsComponent} from '../cat-detail/cat-detai
     styleUrl: './cat-list.component.css',
     templateUrl: './cat-list.component.html'
 })
-export class CatListComponent  implements OnInit{
+export class CatDetailsComponent  implements OnInit{
   ngOnInit(): void {
       throw new Error('Method not implemented.');
   }
