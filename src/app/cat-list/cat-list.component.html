@@ -1,0 +1,18 @@
+<div>
+  <table>
+    <tbody>
+    <tr *ngFor = "let cat of catList" (click)="selectCat(cat)">
+      <td>{{cat.id}}</td>
+      <td>{{cat.firstName}}</td>
+      <td>{{cat.lastName}}</td>
+      <td>{{cat.breed}}</td>
+      <td>{{cat.isFurry ? 'Yes' : 'No'}}</td>
+    </tr>
+    </tbody>
+  </table>
+
+  <app-cat-list-items [cat]="selectedCat">
+  </app-cat-list-items>
+
+</div>
+
