@@ -4,7 +4,7 @@ import {Cat} from '../Shared/Models/cat';
 
 
 @Component({
-  selector: 'app-cat-list-items',
+  selector: 'app-cat-detail',
   imports: [
     NgIf
   ],
@@ -17,4 +17,7 @@ export class CatListItemsComponent {
   @Input() cat?:Cat;
 
 
+}
+
+export class CatDetailComponent {
 }

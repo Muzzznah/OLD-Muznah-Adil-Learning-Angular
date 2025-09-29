@@ -1,16 +1,16 @@
 import {Component, OnInit} from '@angular/core';
 import {Cat} from '../Shared/Models/cat';
 import {NgForOf} from '@angular/common';
-import {CatListItemsComponent} from '../cat-list-items/cat-list-items.component';
+import {CatDetailComponent, CatListItemsComponent} from '../cat-detail/cat-detail.component';
 
 @Component({
-  selector: 'app-cat-list',
-  imports: [
-    NgForOf,
-    CatListItemsComponent
-  ],
-  templateUrl: './cat-list.component.html',
-  styleUrl: './cat-list.component.css'
+    imports: [
+        NgForOf,
+        CatListItemsComponent,
+    ],
+    selector: 'app-cat-list',
+    styleUrl: './cat-list.component.css',
+    templateUrl: './cat-list.component.html'
 })
 export class CatListComponent  implements OnInit{
   ngOnInit(): void {
