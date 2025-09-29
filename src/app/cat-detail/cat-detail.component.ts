@@ -1,6 +1,7 @@
 import {Component, Input} from '@angular/core';
-import {NgIf} from '@angular/common';
+import {NgIf} from "@angular/common";
 import {Cat} from '../Shared/Models/cat';
+
 
 @Component({
   selector: 'app-cat-list-items',
@@ -8,8 +9,8 @@ import {Cat} from '../Shared/Models/cat';
     NgIf
   ],
   standalone: true,
-  templateUrl: './cat-list-items.component.html',
-  styleUrl: './cat-list-items.component.css'
+  templateUrl: './cat-detail.component.html',
+  styleUrl: './cat-detail.component.css'
 })
 export class CatListItemsComponent {
 

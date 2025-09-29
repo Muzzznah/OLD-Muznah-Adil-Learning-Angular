@@ -1,7 +1,7 @@
 import { ComponentFixture, TestBed } from '@angular/core/testing';
 
-import { CatListItemsComponent } from './cat-list-items.component';
-
+import { CatDetailComponent } from './cat-detail.component';
+import {CatListItemsComponent} from '../cat-list-items/cat-list-items.component';
 describe('CatListItemsComponent', () => {
   let component: CatListItemsComponent;
   let fixture: ComponentFixture<CatListItemsComponent>;
@@ -10,7 +10,7 @@ describe('CatListItemsComponent', () => {
     await TestBed.configureTestingModule({
       imports: [CatListItemsComponent]
     })
-    .compileComponents();
+      .compileComponents();
 
     fixture = TestBed.createComponent(CatListItemsComponent);
     component = fixture.componentInstance;
