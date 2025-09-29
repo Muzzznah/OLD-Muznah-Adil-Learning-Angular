@@ -1,11 +1,13 @@
 import { Component } from '@angular/core';
 import {Cat} from '../Shared/Models/cat';
 import {NgForOf} from '@angular/common';
+import {CatListItemsComponent} from '../cat-list-items/cat-list-items.component';
 
 @Component({
   selector: 'app-cat-list',
   imports: [
-    NgForOf
+    NgForOf,
+    CatListItemsComponent
   ],
   templateUrl: './cat-list.component.html',
   styleUrl: './cat-list.component.css'
@@ -26,4 +28,11 @@ export class CatListComponent {
       {id: 7, firstName: "Nina", lastName: "Tabbers", breed: "Ragdoll", isFurry: true},
       {id: 8, firstName: "Felix", lastName: "McScratch", breed: "Russian Blue", isFurry: true},
     ]
+
+  selectedCat?: Cat;
+  selectCat(cat: Cat) {
+    this.selectedCat = cat;
+  }
+
+
 }
