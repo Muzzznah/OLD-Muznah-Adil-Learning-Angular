@@ -1,4 +1,4 @@
-import { Component } from '@angular/core';
+import {Component, OnInit} from '@angular/core';
 import {Cat} from '../Shared/Models/cat';
 import {NgForOf} from '@angular/common';
 import {CatListItemsComponent} from '../cat-list-items/cat-list-items.component';
@@ -12,7 +12,10 @@ import {CatListItemsComponent} from '../cat-list-items/cat-list-items.component'
   templateUrl: './cat-list.component.html',
   styleUrl: './cat-list.component.css'
 })
-export class CatListComponent {
+export class CatListComponent  implements OnInit{
+  ngOnInit(): void {
+      throw new Error('Method not implemented.');
+  }
   title= 'CAT Adoption';
   displayedColumns:string[] = ['id', 'firstName', 'lastName', 'breed', 'isFurry'];
 
