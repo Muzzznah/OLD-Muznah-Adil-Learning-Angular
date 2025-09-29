@@ -9,7 +9,7 @@ import {NgIf} from "@angular/common";
     NgIf
   ],
   templateUrl: './student-detail.component.html',
-  styleUrl: './student-detail.component.scss'
+  styleUrl: './student-detail.component.css'
 })
 export class StudentDetailComponent {
   //Input marks the property as an input property that can receive data from a parent

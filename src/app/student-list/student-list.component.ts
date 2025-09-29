@@ -11,7 +11,7 @@ import {StudentService} from "../service/student.service";
     StudentDetailComponent
   ],
   templateUrl: './student-list.component.html',
-  styleUrl: './student-list.component.scss'
+  styleUrl: './student-list.component.css'
 })
 export class StudentListComponent implements OnInit {
   //Placeholder values for the table
