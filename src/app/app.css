@@ -2,10 +2,8 @@
 .container {
   justify-self: center;
   margin: 0 auto;
-  /*background-color: rgb(235, 174, 203);*/
   padding: 50px;
   border-radius: 8px;
-  /*box-shadow: 0 4px 10px rgba(255, 255, 255, 0.69);*/
 }
 
 h1 {

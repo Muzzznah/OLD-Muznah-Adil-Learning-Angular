@@ -1,12 +1,12 @@
 <div>
   <table class="container">
     <tbody>
-    <tr *ngFor = "let cat of catList" (click)="selectCat(cat)">
-      <td>{{cat.id}}</td>
+    <tr *ngFor = "let cat of catList" (click)="selectCat(cat)" class="item">
+      <td id="id">{{cat.id}}</td>
       <td>{{cat.firstName}}</td>
       <td>{{cat.lastName}}</td>
       <td>{{cat.breed}}</td>
-      <td>{{cat.isFurry ? 'Yes' : 'No'}}</td>
+      <td id="fluffy">{{cat.isFurry ? 'Yes' : 'No'}}</td>
     </tr>
     </tbody>
   </table>

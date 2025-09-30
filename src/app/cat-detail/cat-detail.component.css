@@ -1,7 +1,9 @@
 .container{
+  min-width: 300px;
+  max-width: 400px;
+  font-size: 25px;
   margin: 60px ;
-  padding: 20px;
-  align-self: center;
+  padding: 15px;
   background-color: rgb(255, 255, 255);
   border-radius: 8px;
   box-shadow: 0 4px 10px rgba(255, 255, 255, 0.64);
@@ -13,6 +15,7 @@ h2{
 }
 
 .cat-item{
+  font-size: 30px;
   padding: 5px;
 }
 
