@@ -1,5 +1,6 @@
 import { ComponentFixture, TestBed } from '@angular/core/testing';
 
+// @ts-ignore
 import { CatListComponent } from './cat-list.component';
 
 describe('CatListComponent', () => {

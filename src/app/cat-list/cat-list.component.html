@@ -1,5 +1,14 @@
-<div>
+<div >
   <table class="container">
+    <thead>
+    <tr>
+      <th>ID</th>
+      <th>First Name</th>
+      <th>Last Name</th>
+      <th>Breed</th>
+      <th>Fluffy</th>
+    </tr>
+    </thead>
     <tbody>
     <tr *ngFor = "let cat of catList" (click)="selectCat(cat)" class="item">
       <td id="id">{{cat.id}}</td>

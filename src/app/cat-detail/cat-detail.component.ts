@@ -19,5 +19,3 @@ export class CatListItemsComponent {
 
 }
 
-export class CatDetailComponent {
-}
