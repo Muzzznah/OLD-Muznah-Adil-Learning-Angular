@@ -1,5 +1,5 @@
 import { Injectable } from '@angular/core';
-import {catList} from '../Shared/mockStudent.data';
+import {catList} from '../Shared/mockCat.data';
 import {Observable, of} from 'rxjs';
 import {Cat} from '../Shared/Models/cat';
 

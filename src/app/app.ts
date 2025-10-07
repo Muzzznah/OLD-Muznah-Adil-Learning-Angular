@@ -12,5 +12,5 @@ import {CatDetailsComponent} from './cat-list/cat-list.component';
   styleUrl: './app.css'
 })
 export class AppComponent {
-  title= 'Cat Adoption Management System';
+  title= 'CAT Adoption';
 }
