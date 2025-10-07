@@ -1,6 +1,6 @@
 import { Injectable } from '@angular/core';
 //import our mock data
-import {userList} from "../Shared/mockStudent-data";
+import {userList} from "../Shared/mockStudent.data";
 import { Observable, of } from 'rxjs';
 import {User} from "../Shared/Models/User";
 
