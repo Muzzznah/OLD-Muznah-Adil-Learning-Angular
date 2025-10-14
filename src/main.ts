@@ -1,18 +1,21 @@
 import { bootstrapApplication } from '@angular/platform-browser';
-import { appConfig } from './app/app.config';
 import { AppComponent } from './app/app';
-import {provideRouter, Router} from '@angular/router';
-import {ApplicationRef} from '@angular/core';
+import {provideRouter, Router, Routes} from '@angular/router';
+import {CatListItemsComponent} from './app/cat-detail/cat-detail.component';
+import {CatDetailsComponent} from './app/cat-list/cat-list.component';
+import {ModifyCatComponent} from './app/modify-cat/modify-cat.component';
+import {PageNotFoundComponent} from './app/page-not-found/page-not-found.component';
 
 
-// const routers: Routers = [
-//   {path: '', redirectTo: '/students', pathMatch: 'full'},
-//   {path: 'students', component: StudentListComponent},
-//   {path: 'students/:id', component: StudentDetailComponent},
-//   {path: 'modify-student', component: ModifyStudent}
-// ]
-//
-// // To adjust the bootstrap to import the router
-// bootstrapApplication(AppComponent, {
-//   providers:[provideRouter(routers)]
-// }).then(r:ApplicationRef=>console.log("Boot Strap Succussful"));
+const routes: Routes = [
+  {path: '', redirectTo: '/students', pathMatch: 'full'},
+  {path: 'students', component: CatDetailsComponent},
+  {path: 'students/:id', component: CatListItemsComponent},
+  {path: 'modify-student', component: ModifyCatComponent},
+  {path: '**', component:PageNotFoundComponent}//Wildcard route for a 404 page
+]
+bootstrapApplication(AppComponent, {
+  providers: [provideRouter(routes)]
+}).then(r => console.log('Bootstrap successful'));
+
+
