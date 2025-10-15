@@ -1,6 +1,4 @@
 import { ComponentFixture, TestBed } from '@angular/core/testing';
-
-import { CatDetailComponent } from './cat-detail.component';
 import {CatDetailsComponent} from '../cat-list/cat-list.component';
 describe('CatDetailsComponent', () => {
   let component: CatDetailsComponent;
