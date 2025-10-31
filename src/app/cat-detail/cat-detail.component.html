@@ -1,8 +1,11 @@
 <div *ngIf = "cat" class="container">
   <h2>Cat Details</h2>
-  <p class="cat-item"><strong>ID: </strong>{{cat.id}}</p>
-  <p class="cat-item"><strong>First Name: </strong>{{cat.firstName}}</p>
-  <p class="cat-item"><strong>Last Name: </strong>{{cat.lastName}}</p>
-  <p class="cat-item"><strong>Breed: </strong>{{cat.breed}}</p>
-  <p class="cat-item"><strong>Fluffy: </strong>{{cat.isFurry ? 'Yes' : 'No' }}</p>
+  <p><strong>ID:</strong> {{ cat.id }}</p>
+  <p><strong>First Name:</strong> {{ cat.firstName }}</p>
+  <p><strong>Last Name:</strong> {{ cat.lastName }}</p>
+  <p><strong>Breed:</strong> {{ cat.breed }}</p>
+  <p><strong>Fluffy:</strong> {{ cat.isFurry ? 'Yes' : 'No' }}</p>
+  <button (click)="goBackward()" [disabled]="currentIndex === 0">Previous</button>
+  <button (click)="goForward()" [disabled]="currentIndex === catList.length - 1">Next</button>
+  <button (click)="goBack()">Back to Cat List</button>
 </div>

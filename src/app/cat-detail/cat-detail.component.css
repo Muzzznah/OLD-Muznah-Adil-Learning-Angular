@@ -1,22 +1,37 @@
-.container{
-  min-width: 300px;
-  max-width: 400px;
-  font-size: 25px;
-  margin: 60px ;
-  padding: 15px;
-  background-color: rgb(255, 255, 255);
-  border-radius: 8px;
-  box-shadow: 0 4px 10px rgba(255, 255, 255, 0.64);
+.cat-detail {
+  border: 1px solid #ddd;
+  padding: 16px;
+  margin-top: 16px;
+  background-color: #f9f9f9;
 }
 
-h2{
-  text-align: center;
-  margin-bottom: 0;
+h2 {
+  margin-top: 0;
+}
+/* Button Styles */
+button {
+  background-color: #ff005e; /* Blue background */
+  border: none; /* Remove default border */
+  color: white; /* White text color */
+  padding: 10px 20px; /* Padding around text */
+  text-align: center; /* Center text */
+  text-decoration: none; /* Remove underline */
+  display: inline-block; /* Align buttons inline */
+  font-size: 16px; /* Font size */
+  margin: 5px 10px; /* Space between buttons */
+  cursor: pointer; /* Pointer cursor on hover */
+  border-radius: 5px; /* Rounded corners */
+  transition: background-color 0.3s ease; /* Smooth transition for hover effect */
 }
 
-.cat-item{
-  font-size: 30px;
-  padding: 5px;
+/* Hover Effect */
+button:hover {
+  background-color: #b30042; /* Darker blue on hover */
 }
 
-
+/* Disabled Button State */
+button:disabled {
+  background-color: #ccc; /* Gray background for disabled state */
+  color: #666; /* Darker gray text for disabled state */
+  cursor: not-allowed; /* Change cursor to not-allowed */
+}

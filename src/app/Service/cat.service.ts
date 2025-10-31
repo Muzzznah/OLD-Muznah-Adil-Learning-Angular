@@ -1,44 +1,45 @@
 import { Injectable } from '@angular/core';
 import {catList} from '../Shared/mockCat.data';
-import {Observable, of} from 'rxjs';
 import {Cat} from '../Shared/Models/cat';
-
+import {Observable, of} from 'rxjs';
 
 @Injectable({
-  providedIn: 'root'
+  providedIn: 'root',
 })
+
 export class CatService {
-  private cats: Cat[] = catList
-  constructor(){}
-  getCats():Observable<Cat[]>{
-    return of(catList);
-  }
 
-  read(catId: number): Observable<Cat | undefined> {
-    return of(this.cats.find(c => c.id === catId));
-  }
+  private cats: Cat[] = catList;//Local copy of cat data for CRUD Operations
+  constructor() { }
+  //Returns all cats
 
-  create(newCat:Cat):Observable<Cat[]>{
-    this.cats.push(newCat)
+  getCats(): Observable<Cat[]> {
     return of(this.cats);
   }
 
-  updateCat(updatedCat: Cat): Observable<Cat[]>{
-    const index = this.cats.findIndex(cat => cat.id === updatedCat.id);
-    if (index !== -1) {
-      this.cats[index] = updatedCat;
-    }
-    return of(this.cats);
+  getCatById(id: number): Observable<Cat | undefined> {
+    return of(this.cats.find(cat => cat.id === id));
   }
 
-  deleteCat(catId: number) : Observable<Cat[]>{
-    this.cats = this.cats.filter(cat => cat.id !== catId);
-    return of(this.cats);
-  }
-
-  getCatById(catId:number): Observable<Cat | undefined>{
-    const cat = this.cats.find(cat => cat.id === catId);
+  addCat(cat: Cat): Observable<Cat> {
+    this.cats.push(cat);
     return of(cat);
   }
 
+  updateCat(updatedCat: Cat): Observable<Cat | undefined> {
+    const index = this.cats.findIndex(cat => cat.id === updatedCat.id);
+    if (index > -1) {
+      this.cats[index] = updatedCat;
+      return of(updatedCat);
+    }
+    return of(undefined);
+  }
+
+  deleteCat(id: number): void {
+    this.cats = this.cats.filter(cat => cat.id !== id);
+  }
+  // New method to generate a new unique ID
+  generateNewId(): number {
+    return this.cats.length > 0 ? Math.max(...this.cats.map(cat => cat.id)) + 1 : 1;
+  }
 }

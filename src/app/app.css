@@ -1,46 +1,71 @@
-
 .container {
-  justify-self: center;
+  max-width: 600px;
   margin: 0 auto;
-  padding: 50px;
+  padding: 20px;
+  background-color: #f0f0f0;
   border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(255, 255, 255, 0.64);
 }
 
-h1 {
-  font-size: 50px;
+h2 {
   text-align: center;
-  color: #ffffff;
+  color: #333;
   margin-bottom: 20px;
 }
 
-/*.user-card {*/
-/*  background-color: #d77474;*/
-/*  padding: 15px;*/
-/*  margin-bottom: 15px;*/
-/*  border-radius: 5px;*/
-/*  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);*/
-/*}*/
+.user-card {
+  background-color: #fff;
+  padding: 15px;
+  margin-bottom: 15px;
+  border-radius: 5px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
 
-/*.user-card h3 {*/
-/*  margin: 0;*/
-/*  color: #880027;*/
-/*}*/
+.user-card h3 {
+  margin: 0;
+  color: #007bff;
+}
 
-/*.user-card p {*/
-/*  margin: 5px 0;*/
-/*  color: #000000;*/
-/*}*/
+.user-card p {
+  margin: 5px 0;
+  color: #555;
+}
 
-/*.toggle-button {*/
-/*  margin-top: 10px;*/
-/*  padding: 5px 10px;*/
-/*  background-color: #880027;*/
-/*  color: white;*/
-/*  border: none;*/
-/*  border-radius: 4px;*/
-/*  cursor: pointer;*/
-/*}*/
+/* Style for the navigation bar */
+.nav-bar {
+  background-color: #ffbad5; /* Light grey background */
+  padding: 20px; /* Padding around the navbar */
+  border-bottom: 1px solid #ffffff; /* Border for separation */
+}
 
-/*.toggle-button:hover {*/
-/*  background-color: #9e3458;*/
-/*}*/
+.nav-bar nav {
+  display: flex;
+  justify-content: center; /* Center the links */
+}
+
+.nav-bar a {
+  text-decoration: none; /* Remove underline from links */
+  color: #ff006f; /* Blue color for links */
+  font-size: 18px; /* Font size for links */
+  margin: 0 30px; /* Space between links */
+}
+
+.nav-bar a.active {
+  font-weight: bold; /* Bold text for active link */
+  color: #b30042; /* Darker blue for active link */
+}
+
+/* Style for the main container */
+.app-container {
+  padding: 20px; /* Padding around the main content */
+  max-width: 800px; /* Max width for the content area */
+  background-color: #ffbad5; /* White background */
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1); /* Light shadow for a lifted effect */
+}
+
+/* Style for the title */
+.app-container h1 {
+  font-size: 24px; /* Font size for the title */
+  color: #343a40; /* Dark color for the title text */
+  text-align: center; /* Center the title text */
+}

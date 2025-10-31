@@ -1,12 +1,11 @@
 
 
 .container {
-  background-color: rgb(235, 174, 203);
   margin: 10px;
   border-radius: 8px;
-  box-shadow: 0 4px 10px rgba(255, 255, 255, 0.64);
 
 }
+
 div{
   align-items: center;
 }
@@ -31,7 +30,7 @@ td{
 
 .item:hover{
   background-color: rgb(170, 111, 137);
-  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.8);
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1); /* Light shadow for a lifted effect */
 }
 
 #id{

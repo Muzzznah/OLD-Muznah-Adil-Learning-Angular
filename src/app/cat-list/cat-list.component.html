@@ -1,3 +1,4 @@
+<link rel="stylesheet" href="../modify-cat/modify-cat.component.css">
 <div >
   <table class="container">
     <thead>
@@ -10,7 +11,7 @@
     </tr>
     </thead>
     <tbody>
-    <tr *ngFor = "let cat of catList" (click)="selectCat(cat)" class="item">
+    <tr *ngFor="let cat of catList" [routerLink]="['/cats',cat.id ]" class="item">
       <td id="id">{{cat.id}}</td>
       <td>{{cat.firstName}}</td>
       <td>{{cat.lastName}}</td>
@@ -19,9 +20,6 @@
     </tr>
     </tbody>
   </table>
-
-  <app-cat-detail [cat]="selectedCat">
-  </app-cat-detail>
 
 </div>
 

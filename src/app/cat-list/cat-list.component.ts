@@ -1,38 +1,40 @@
 import {Component, OnInit} from '@angular/core';
 import {Cat} from '../Shared/Models/cat';
 import {NgForOf} from '@angular/common';
-import {CatListItemsComponent} from "../cat-detail/cat-detail.component";
 import {CatService} from '../Service/cat.service';
+import {RouterLink} from '@angular/router';
 
 @Component({
-    imports: [
-        NgForOf,
-        CatListItemsComponent,
-    ],
-    selector: 'app-cat-list',
-    styleUrl: './cat-list.component.css',
-    templateUrl: './cat-list.component.html'
+  selector: 'app-cat-list',
+  imports: [
+    RouterLink,
+    NgForOf
+  ],
+  templateUrl: './cat-list.component.html',
+  styleUrl: './cat-list.component.css',
 })
-export class CatDetailsComponent implements OnInit{
-  displayedColumns: string[] = ['id', 'firstName', 'lastName', 'breed', 'isFurry'];
-  //Can declare values either way
+export class CatListComponent implements OnInit {
+  //Placeholder values for the table
+  displayedColumns:string[]= ['id', 'firstName', 'lastName', 'breed', 'isFurry'];
   catList: Cat[] = [];
 
-  constructor(private catService: CatService) {}
+  constructor (private catService: CatService){
+    //this constructor is primarily used for dependency injection
+  }
 
-  ngOnInit(): void {
+
+  ngOnInit(){
+    //This lifecycle hook is a good place to fetch and init our data
     this.catService.getCats().subscribe({
-      next: (data: Cat[])=> this.catList = data,
+      next: (data: Cat[]) => this.catList = data,
       error:err => console.error("Error fetching Cats", err),
       complete:() => console.log("Cat data fetch complete!")
-    }) // = this.catService.getCats();
-    // console.log("CatDetailsComponent Initialized with cats: ", this.catList);
-  }
+    })
 
+  }
   selectedCat?: Cat;
-  selectCat(cat: Cat) {
+  selectCat(cat: Cat): void {
     this.selectedCat = cat;
   }
-
 
 }

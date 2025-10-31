@@ -25,7 +25,6 @@
               }
             ],
             "styles": [
-              "src/custom-theme.scss",
               "src/styles.css"
             ]
           },
@@ -90,9 +89,6 @@
       }
     }
   },
-  "cli": {
-    "analytics": "3cc7c5e6-82ed-4c42-be9d-2a3d7d83522f"
-  },
   "schematics": {
     "@schematics/angular:component": {
       "type": "component"
@@ -118,5 +114,8 @@
     "@schematics/angular:resolver": {
       "typeSeparator": "."
     }
+  },
+  "cli": {
+    "analytics": "27e0288b-e659-4f6b-887c-52f0c3da9f6d"
   }
 }
