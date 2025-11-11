@@ -4,18 +4,20 @@
     <thead>
     <tr>
       <th>ID</th>
-      <th>First Name</th>
-      <th>Last Name</th>
-      <th>Breed</th>
+      <th>Full Name</th>
+
+      <th>breed</th>
+      <th>Budget</th>
       <th>Fluffy</th>
     </tr>
     </thead>
     <tbody>
     <tr *ngFor="let cat of catList" [routerLink]="['/cats',cat.id ]" class="item">
       <td id="id">{{cat.id}}</td>
-      <td>{{cat.firstName}}</td>
-      <td>{{cat.lastName}}</td>
+      <td>{{ cat | fullName  }}</td>
+
       <td>{{cat.breed}}</td>
+      <td>{{cat.budget | currency: 'CAD': "symbol-narrow"}}</td>
       <td id="fluffy">{{cat.isFurry ? 'Yes' : 'No'}}</td>
     </tr>
     </tbody>

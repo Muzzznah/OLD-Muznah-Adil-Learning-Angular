@@ -1,21 +1,25 @@
 import {Component, OnInit} from '@angular/core';
 import {Cat} from '../Shared/Models/cat';
-import {NgForOf} from '@angular/common';
+import {CurrencyPipe, NgForOf, UpperCasePipe} from '@angular/common';
 import {CatService} from '../Service/cat.service';
 import {RouterLink} from '@angular/router';
+import {FullNamePipe} from '../pipes/full-name.pipe';
 
 @Component({
   selector: 'app-cat-list',
   imports: [
     RouterLink,
-    NgForOf
+    NgForOf,
+    CurrencyPipe,
+    FullNamePipe,
+    UpperCasePipe
   ],
   templateUrl: './cat-list.component.html',
   styleUrl: './cat-list.component.css',
 })
 export class CatListComponent implements OnInit {
   //Placeholder values for the table
-  displayedColumns:string[]= ['id', 'firstName', 'lastName', 'breed', 'isFurry'];
+  displayedColumns:string[]= ['id', 'firstName', 'lastName', 'breed','budget', 'isFurry'];
   catList: Cat[] = [];
 
   constructor (private catService: CatService){
